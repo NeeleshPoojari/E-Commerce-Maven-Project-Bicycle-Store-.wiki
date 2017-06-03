@@ -1,0 +1,1 @@
+* hibernate is Object Relational model tool that is used to persistennce object into database.Hibernate provide Collection,Inheritance,and HQL for independent commands. 
